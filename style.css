@@ -1,0 +1,400 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6fa;
+    color: #263238;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: #173f5f;
+    color: white;
+    text-align: center;
+    padding: 28px 15px;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 15px;
+    opacity: 0.9;
+}
+
+/* Main Container */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+/* Main Dashboard */
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+.card h3 {
+    font-size: 16px;
+    color: #607d8b;
+    margin-bottom: 12px;
+}
+
+.card h2 {
+    color: #173f5f;
+    font-size: 23px;
+}
+
+/* Section Cards */
+.section-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+.section-card h2 {
+    color: #173f5f;
+    margin-bottom: 20px;
+    font-size: 21px;
+}
+
+.section-description {
+    color: #607d8b;
+    margin-top: -12px;
+    margin-bottom: 20px;
+}
+
+/* Admin Analytics */
+.analytics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.analytics-card {
+    background: #eef7fb;
+    border-left: 4px solid #168aad;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.analytics-card h3 {
+    color: #607d8b;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.analytics-card p {
+    color: #173f5f;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.analytics-message {
+    color: #607d8b;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+/* Classroom Controls */
+.control-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 0;
+}
+
+.control-row h3 {
+    font-size: 17px;
+    margin-bottom: 4px;
+}
+
+.control-row p {
+    color: #78909c;
+    font-size: 14px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #e0e0e0;
+    margin: 10px 0;
+}
+
+/* Buttons */
+.button {
+    background: #168aad;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.button:hover {
+    background: #126782;
+}
+
+.button:disabled {
+    background: #aab7c4;
+    cursor: not-allowed;
+}
+
+.calculate-button {
+    margin-top: 10px;
+    padding: 13px 22px;
+}
+
+/* Input Groups */
+.input-group {
+    margin-bottom: 16px;
+}
+
+.input-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 7px;
+    color: #455a64;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #cfd8dc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #168aad;
+}
+
+.input-group input:disabled {
+    background: #eeeeee;
+    cursor: not-allowed;
+}
+
+/* Calculation Results */
+.result-area {
+    background: #eef7fb;
+    border-left: 4px solid #168aad;
+    padding: 18px;
+    border-radius: 6px;
+    margin-top: 22px;
+}
+
+.result-area h3 {
+    margin-bottom: 10px;
+    color: #173f5f;
+}
+
+.result-area p {
+    margin: 7px 0;
+}
+
+.result-area strong {
+    color: #126782;
+}
+
+/* Graph Containers */
+.chart-container {
+    position: relative;
+    width: 100%;
+    height: 350px;
+    padding: 10px;
+}
+
+/* Monthly Summary */
+.monthly-summary {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.summary-box {
+    background: #eef7fb;
+    border-left: 4px solid #168aad;
+    padding: 18px;
+    border-radius: 7px;
+    text-align: center;
+}
+
+.summary-box h3 {
+    color: #607d8b;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.summary-box p {
+    color: #173f5f;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Date-wise Report */
+.date-filter {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.report-message {
+    margin: 15px 0;
+    color: #126782;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.report-total-row {
+    background: #eef7fb;
+    font-weight: bold;
+}
+
+/* Smart Recommendations */
+.recommendation-section {
+    border-top: 4px solid #168aad;
+}
+
+.recommendation-status {
+    background: #eef7fb;
+    color: #173f5f;
+    padding: 15px;
+    border-radius: 7px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.recommendation-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.recommendation-item {
+    background: #f7fafc;
+    border-left: 4px solid #168aad;
+    border-radius: 7px;
+    padding: 17px;
+}
+
+.recommendation-item h3 {
+    color: #173f5f;
+    font-size: 16px;
+    margin-bottom: 7px;
+}
+
+.recommendation-item p {
+    color: #607d8b;
+    font-size: 14px;
+}
+
+/* Tables */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+thead {
+    background: #173f5f;
+    color: white;
+}
+
+th,
+td {
+    padding: 13px 12px;
+    text-align: center;
+    border-bottom: 1px solid #e0e0e0;
+    font-size: 14px;
+}
+
+tbody tr:hover {
+    background: #f1f8fc;
+}
+
+/* Footer */
+footer {
+    background: #173f5f;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 35px;
+    font-size: 14px;
+}
+
+/* Tablet */
+@media (max-width: 1000px) {
+
+    .dashboard,
+    .analytics-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    .container {
+        width: 94%;
+        margin: 18px auto;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    .dashboard,
+    .analytics-grid,
+    .recommendation-list,
+    .monthly-summary,
+    .date-filter {
+        grid-template-columns: 1fr;
+    }
+
+    .section-card {
+        padding: 17px;
+    }
+
+    .control-row {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .chart-container {
+        height: 280px;
+    }
+
+}
